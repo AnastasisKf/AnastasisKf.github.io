@@ -25,7 +25,7 @@ latest_posts:
 
 I am a Postdoctoral Fellow at the School of Economics, UNSW Sydney. I received my PhD in Economics from Universidad Carlos III de Madrid in 2026. My research explores topics in quantitative macroeconomics, household finance, wealth inequality and housing markets.
 
-I am on the 2025-2026 job market and you can download my CV [here](/assets/pdf/CV.pdf)
+You can download my CV [here](/assets/pdf/CV.pdf)
 
 <!--
 Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
